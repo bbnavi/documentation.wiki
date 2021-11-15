@@ -9,7 +9,7 @@
 
 ## Geodaten
 
-| **Name** | **rechtliche Kategorie** | **Lizenz** | **Quellennachweis** | **Link** | **Art** | **Format** | 
+| **Name** | **rechtliche Kategorie** | **Lizenz** | **Quellennachweis** | **Link zum Datensatz** | **Art** | **Format** | 
 | --- | --- | --- | --- | --- | --- | --- |
 | LGB WebAtlas | open data |  |  |  |  |  |
 | Open Street Map | open data | Open Database License (ODbL) 1.0 | [www.openstreetmap.org/copyright](www.openstreetmap.org/copyright) |  | Geodaten |  |
@@ -19,7 +19,7 @@
 
 ## Sharing
 
-| Name | rechtliche Kategorie | Lizenz | Quellennachweis | Link | Art | Format | 
+| **Name** | **rechtliche Kategorie** | **Lizenz** | **Quellennachweis** | **Link zum Datensatz** | **Art** | **Format** | 
 | --- | --- | --- | --- | --- | --- | --- |
 | Nextbike |  |  |  |  |  |  |
 
