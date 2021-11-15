@@ -3,7 +3,7 @@
 
 | **Name** | **rechtliche Kategorie** | **Lizenz** | **Quellennachweis** | **Link** | **Art der Daten** | **Datenformat** | 
 | --- | --- | --- | --- | --- | --- | --- |
-| VBB | shared data |  |  |  |  | GTFS |
+| VBB | open data |  |  |  |  | GTFS |
 
 ***
 
