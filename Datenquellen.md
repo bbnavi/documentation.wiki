@@ -3,7 +3,7 @@
 
 | **Name** | **rechtliche Kategorie** | **Lizenz** | **Quellennachweis** | **Link zum Datensatz** | **Art der Daten** | **Datenformat** | 
 | --- | --- | --- | --- | --- | --- | --- |
-| VBB | open data | [CC BY 4.0] (https://creativecommons.org/licenses/by/4.0/deed.de) | [VBB](https://www.vbb.de/vbb-services/api-open-data/datensaetze/)| https://www.vbb.de/vbb-services/api-open-data/ | Fahrplan-Daten | GTFS |
+| VBB | open data | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de) | [VBB](https://www.vbb.de/vbb-services/api-open-data/datensaetze/)| https://www.vbb.de/vbb-services/api-open-data/ | Fahrplan-Daten | GTFS |
 
 ***
 
