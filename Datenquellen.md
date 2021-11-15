@@ -3,7 +3,7 @@
 
 | **Name** | **rechtliche Kategorie** | **Lizenz** | **Quellennachweis** | **Link** | **Art der Daten** | **Datenformat** | 
 | --- | --- | --- | --- | --- | --- | --- |
-| VBB | open data |  |  |  |  | GTFS |
+| VBB | open data | CC BY 4.0 | VBB [Link](https://www.vbb.de/vbb-services/api-open-data/datensaetze/|  |  | GTFS |
 
 ***
 
