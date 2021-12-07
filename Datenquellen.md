@@ -26,3 +26,7 @@
 | Nextbike |  |  |  |  |  |  |
 
 ***
+
+## Icons
+
+<img width="1657" alt="Bildschirmfoto 2021-12-07 um 15 01 40" src="https://user-images.githubusercontent.com/1942953/145043413-cffa4aa7-a0ca-4dd0-b031-c950a7f54cad.png">
