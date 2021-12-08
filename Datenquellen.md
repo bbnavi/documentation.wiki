@@ -4,6 +4,7 @@
 | **Name** | **rechtliche Kategorie** | **Lizenz** | **Quellennachweis** | **Link zum Datensatz** | **Art der Daten** | **Datenformat** | 
 | --- | --- | --- | --- | --- | --- | --- |
 | VBB | open data | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de) | [VBB](https://www.vbb.de/vbb-services/api-open-data/datensaetze/)| https://www.vbb.de/vbb-services/api-open-data/ | Fahrplan-Daten | GTFS |
+| DELFI | open data | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de) | [DELFI](https://www.delfi.de)| [`https://www.opendata-oepnv.de/ht/de/organisation/delfi/startseite?…`](https://www.opendata-oepnv.de/ht/de/organisation/delfi/startseite?tx_vrrkit_view%5Bdataset_name%5D=deutschlandweite-sollfahrplandaten-gtfs&tx_vrrkit_view%5Baction%5D=details&tx_vrrkit_view%5Bcontroller%5D=View) bzw. [`gtfs.mfdz.de`](https://gtfs.mfdz.de) | Fahrplan-Daten | GTFS |
 
 ***
 
