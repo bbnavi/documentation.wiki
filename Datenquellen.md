@@ -30,4 +30,4 @@
 
 ## Icons
 
-<img width="1657" alt="Bildschirmfoto 2021-12-07 um 15 01 40" src="https://user-images.githubusercontent.com/1942953/145043413-cffa4aa7-a0ca-4dd0-b031-c950a7f54cad.png">
+<img width="1509" alt="Bildschirmfoto 2022-01-17 um 12 51 48" src="https://user-images.githubusercontent.com/1942953/149764971-be1ced2a-5259-48a9-9f6b-6d6e51028bef.png">
