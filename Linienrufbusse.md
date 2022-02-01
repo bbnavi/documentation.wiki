@@ -4,7 +4,7 @@ _Rufbusse mit fester Route und festem Zeitplan, die aber nur fahren wenn man vor
 ***
 
 # Funktionsweise
-OTP (OpenTripPlanner) Backend verwendet einen Berlin-Brandenburg-Ausschnitt aus dem [DELFI-GTFS-Datensatz Gitlab](https://gitlab.tpwd.de/tpwd/bb-navi/opentripplaner-berlin-brandenburg/-/blob/9dcddf9e5c035134105a444972b62f9d8dbdc86a/Dockerfile#L12) oder [DELFI-GTFS-Datensatz GitHub](https://github.com/bbnavi/opentripplaner-berlin-brandenburg/blob/766356adc66ba88f9b8a1777e74f6a7c5380c364/Dockerfile#L12)
+OTP (OpenTripPlanner) Backend verwendet einen Berlin-Brandenburg-Ausschnitt + 30km aus dem [DELFI-GTFS-Datensatz Gitlab](https://gitlab.tpwd.de/tpwd/bb-navi/opentripplaner-berlin-brandenburg/-/blob/9dcddf9e5c035134105a444972b62f9d8dbdc86a/Dockerfile#L12) oder [DELFI-GTFS-Datensatz GitHub](https://github.com/bbnavi/opentripplaner-berlin-brandenburg/blob/766356adc66ba88f9b8a1777e74f6a7c5380c364/Dockerfile#L12)
 //Welches Repo ist das aktuelle? 
 
 Der Datensatz wird von gtfs-hub (Repo von Holger) erzeugt. Das ist ein großes Repo, deshalb hier der direkte [Link](https://github.com/mfdz/gtfs-hub/blob/d1338336ccecd884a727f7efe60fa4263513be6a/makefile#L154-L159) zum Ort wo der Datensatz erzeugt wird.
