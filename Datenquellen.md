@@ -24,7 +24,7 @@
 
 | **Name** | **rechtliche Kategorie** | **Lizenz** | **Quellennachweis** | **Link zum Datensatz** | **Art der Daten** | **Datenformat** | 
 | --- | --- | --- | --- | --- | --- | --- |
-| Nextbike |  |  |  |  |  |  |
+| Nextbike | open data |  |  |  | Verfügbarkeit von Leihfahrrädern | GBFS |
 
 ***
 
