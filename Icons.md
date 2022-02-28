@@ -4,9 +4,12 @@
 
 | **Name** | **Beschreibung** | **erstellt durch** | **Größe** | **Icon** |
 | --- | --- | --- | --- | --- |
+| bbnavi Favicon |  |  |  |  |
 | Sehenswürdigkeit |  |  |  |  |
-
-
+| Fahrrad-Vermietung |  |  |  |  |
+| E-Bike-Vermietung |  |  |  |  |
+| E-Bike-Ladestation |  |  |  |  |
+| Fahrrad-Werkstatt / Reparatur |  |  |  |  |
 
 ***
 
