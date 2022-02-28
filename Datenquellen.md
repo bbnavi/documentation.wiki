@@ -24,7 +24,7 @@
 
 | **Name** | **rechtliche Kategorie** | **Lizenz** | **Quellennachweis** | **Link zum Datensatz** | **Art der Daten** | **Datenformat** | 
 | --- | --- | --- | --- | --- | --- | --- |
-| [Nextbike Berlin](https://www.nextbike.de/de/berlin/) | open data | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/legalcode) |  | https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_bn/gbfs.json | Verfügbarkeit von Leihfahrrädern | GBFS |
-| [Nextbike Potsdam](https://www.nextbike.de/de/potsdam/) | open data | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/legalcode) |  | https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_dc/gbfs.json | Verfügbarkeit von Leihfahrrädern | GBFS |
+| [Nextbike Berlin](https://www.nextbike.de/de/berlin/) | open data | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/legalcode) | / | https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_bn/gbfs.json | Verfügbarkeit von Leihfahrrädern | GBFS |
+| [Nextbike Potsdam](https://www.nextbike.de/de/potsdam/) | open data | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/legalcode) | / | https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_dc/gbfs.json | Verfügbarkeit von Leihfahrrädern | GBFS |
 ***
 
