@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | bbnavi Favicon |  |  |  |  |
 | Sehenswürdigkeit |  |  |  |  |
-| Fahrrad-Vermietung | rot eckig | NM | 50 px |  |
+| Fahrrad-Vermietung | rot eckig Haus| NM | 50 px | [Fahrradverleih_Haus_50px-13](https://user-images.githubusercontent.com/90450218/158614451-546c29be-723e-4238-85be-bb0cea976c98.svg) |
 | E-Bike-Vermietung |  |  |  |  |
 | E-Bike-Ladestation |  |  |  |  |
 | Fahrrad-Werkstatt / Reparatur |  |  |  |  |
