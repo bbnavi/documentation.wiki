@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | bbnavi Favicon |  |  |  |  |
 | Sehenswürdigkeit |  |  |  |  |
-| Fahrrad-Vermietung |  |  |  |  |
+| Fahrrad-Vermietung | rot eckig | NM | 50 px |  |
 | E-Bike-Vermietung |  |  |  |  |
 | E-Bike-Ladestation |  |  |  |  |
 | Fahrrad-Werkstatt / Reparatur |  |  |  |  |
