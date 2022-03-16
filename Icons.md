@@ -12,7 +12,7 @@
 | E-Bike-Vermietung |  |  |  |  |
 | E-Bike-Ladestation | grün rund | NM | 50 px | [E-Bike_Ladestation-07](https://user-images.githubusercontent.com/90450218/158616006-4cd9091f-0298-4b5f-80fa-85162ad80b3c.svg) |
 | Fahrrad-Werkstatt / Reparatur |  |  |  |  |
-
+| Coworking Space |  |  |  |  |
 ***
 
 
